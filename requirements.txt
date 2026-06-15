@@ -1,0 +1,24 @@
+# SpaceX DCF Valuation — Python dependencies
+# Tested with Python 3.10. Versions are pinned to the set this project was
+# built and verified against; loosen them if you need newer Python support.
+
+# --- Core numerical / data stack ---
+numpy==1.24.1
+pandas==1.5.3
+
+# --- Visualization ---
+matplotlib==3.8.4
+seaborn==0.13.2
+plotly==5.22.0
+
+# --- Spreadsheet export (pandas .to_excel) ---
+openpyxl==3.1.5
+
+# --- Interactive dashboard ---
+streamlit==1.39.1
+
+# --- Notebook (run notebooks/spacex_dcf_analysis.ipynb) ---
+jupyterlab>=4.0
+ipykernel==7.3.0
+nbformat==5.10.4
+nbconvert==7.17.1
